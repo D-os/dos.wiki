@@ -1,5 +1,5 @@
 # D/os
-Dee Operating System
+_δέος (déos)_ — Dee Operating System
 
 ## Design choices
 
