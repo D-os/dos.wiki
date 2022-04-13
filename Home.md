@@ -11,7 +11,7 @@ _δέος (déos)_ — Dee Operating System
 | init      | [Android Init][2] |
 | libc      | [musl][3] |
 | libc++    | [LLVM libc++][4] |
-| Display   | [Wayland][5] + [Wayfire][6] |
+| Display   | [Wayland][5] (compositor TBD) |
 | GUI       | [Android Binder][7] + [OpenBinder][8] + [libbe][9] + [Verdigris][10] |
 
 [1]: https://www.kernel.org
@@ -19,7 +19,6 @@ _δέος (déos)_ — Dee Operating System
 [3]: https://musl.libc.org
 [4]: https://libcxx.llvm.org
 [5]: https://wayland.freedesktop.org
-[6]: https://wayfire.org
 [7]: https://elinux.org/Android_Binder
 [8]: http://www.angryredplanet.com/~hackbod/openbinder/docs/html/
 [9]: https://www.haiku-os.org/legacy-docs/bebook/index.html
