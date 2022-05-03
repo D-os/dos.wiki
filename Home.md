@@ -40,3 +40,7 @@ _δέος (déos)_ — Dee Operating System
 [17]: http://www.mirbsd.org/mksh.htm
 [18]: https://fishshell.com
 [19]: https://sw.kovidgoyal.net/kitty/
+
+## Supported Architectures
+
+* AMD64 / x86_64
